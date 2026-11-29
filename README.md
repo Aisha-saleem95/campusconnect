@@ -73,8 +73,6 @@ MONGO_URI=your_mongodb_connection_string
 JWT_SECRET=your_secret_key
 ```
 
-Do not upload your actual `.env` file or database credentials to GitHub.
-
 ## Author
 
 CampusConnect - Full Stack Development Project
