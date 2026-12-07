@@ -1,5 +1,4 @@
-
-const API_BASE_URL = "http://localhost:5000/api";
+const API_BASE_URL = "https://campusconnect-2tl7.vercel.app/api";
 
 async function handleResponse(response, defaultMessage) {
   const data = await response.json().catch(() => ({}));
