@@ -1,5 +1,5 @@
 const Post = require("../models/post");
-const User = require("../models/user");
+const User = require("../models/User");
 
 // Create post
 const createPost = async (req, res) => {
